@@ -76,3 +76,5 @@ Advanced job filtering
 Responsive design
 
 RESTful API architecture
+
+DEVELOPED BY SWEATHA B
